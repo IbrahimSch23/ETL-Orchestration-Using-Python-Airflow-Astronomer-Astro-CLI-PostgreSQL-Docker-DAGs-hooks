@@ -1,12 +1,4 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-# ETL-Orchestration-Using-Python-Airflow-Astronomer-Astro-CLI-PostgreSQL-Docker-DAGs-hooks
-=======
-Overview
-========
-=======
 # Live Weather ETL Pipeline — Apache Airflow & Astro CLI
->>>>>>> 378ad48 (docs: add complete README with DAG nodes, connections and matrices)
 
 Containerized batch ETL pipeline that extracts real-time meteorological telemetry from a REST API via Airflow's `HttpHook`, transforms and normalizes JSON payloads in Python, and loads structured observations into PostgreSQL. Orchestrated locally with **Astronomer Astro CLI** and **Docker**.
 
@@ -186,9 +178,3 @@ astro dev start
 | Container health | `astro dev ps` | Scheduler, webserver, triggerer, and DB status |
 
 ---
-
-<<<<<<< HEAD
-The Astronomer CLI is maintained with love by the Astronomer team. To report a bug or suggest a change, reach out to our support.
->>>>>>> 697b4d1 (feat: add Airflow weather ETL pipeline with Astro CLI)
-=======
->>>>>>> 378ad48 (docs: add complete README with DAG nodes, connections and matrices)
